@@ -52,7 +52,7 @@ namespace HasanBlog.Controllers
                     ModelState.AddModelError("Image", "Invalid image format. Allowed formats are .jpg, .jpeg, .png");
                     return View(postViewModel);
                 }
-                postViewModel.Post.FeatureImageUrl = await UploadFileToFolder(postViewModel.FeatureImage);
+                postViewModel.Post.FeatureImagePath = await UploadFileToFolder(postViewModel.FeatureImage);
                 _context.Posts.Add(postViewModel.Post);
                 _context.SaveChanges();
 
@@ -100,16 +100,16 @@ namespace HasanBlog.Controllers
                 }
 
                 var existingFilePath = Path.Combine(_webHostEnvironment.WebRootPath, "images",
-                    Path.GetFileName(postFromDb.FeatureImageUrl));
+                    Path.GetFileName(postFromDb.FeatureImagePath));
                 if (System.IO.File.Exists(existingFilePath))
                 {
                     System.IO.File.Delete(existingFilePath);
                 }
-                postViewModel.Post.FeatureImageUrl = await UploadFileToFolder(postViewModel.FeatureImage);
+                postViewModel.Post.FeatureImagePath= await UploadFileToFolder(postViewModel.FeatureImage);
             }
             else
             {
-                postViewModel.Post.FeatureImageUrl = postFromDb.FeatureImageUrl;
+                postViewModel.Post.FeatureImagePath = postFromDb.FeatureImagePath;
             }
 
             _context.Posts.Update(postViewModel.Post);
@@ -158,9 +158,9 @@ namespace HasanBlog.Controllers
             {
                 return NotFound();
             }
-            if (!string.IsNullOrEmpty(postFromDb.FeatureImageUrl))
+            if (!string.IsNullOrEmpty(postFromDb.FeatureImagePath))
             {
-                var imagePath = Path.Combine(_webHostEnvironment.WebRootPath, "images", Path.GetFileName(postFromDb.FeatureImageUrl));
+                var imagePath = Path.Combine(_webHostEnvironment.WebRootPath, "images", Path.GetFileName(postFromDb.FeatureImagePath));
                 if (System.IO.File.Exists(imagePath))
                 {
                     System.IO.File.Delete(imagePath);

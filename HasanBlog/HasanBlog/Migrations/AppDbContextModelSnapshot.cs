@@ -71,14 +71,14 @@ namespace HasanBlog.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
-                    b.Property<DateTime>("CommetDate")
+                    b.Property<DateTime>("CommentDate")
                         .HasColumnType("datetime2");
 
                     b.Property<string>("Content")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<int>("PostID")
+                    b.Property<int>("PostId")
                         .HasColumnType("int");
 
                     b.Property<string>("UserName")
@@ -88,7 +88,7 @@ namespace HasanBlog.Migrations
 
                     b.HasKey("Id");
 
-                    b.HasIndex("PostID");
+                    b.HasIndex("PostId");
 
                     b.ToTable("Comments");
                 });
@@ -113,7 +113,7 @@ namespace HasanBlog.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<string>("FeatureImageUrl")
+                    b.Property<string>("FeatureImagePath")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
@@ -122,8 +122,8 @@ namespace HasanBlog.Migrations
 
                     b.Property<string>("Title")
                         .IsRequired()
-                        .HasMaxLength(400)
-                        .HasColumnType("nvarchar(400)");
+                        .HasMaxLength(200)
+                        .HasColumnType("nvarchar(200)");
 
                     b.HasKey("Id");
 
@@ -138,7 +138,7 @@ namespace HasanBlog.Migrations
                             Author = "Hasan",
                             CategoryId = 1,
                             Content = "Artificial Intelligence is evolving...",
-                            FeatureImageUrl = "https://example.com/ai.jpg",
+                            FeatureImagePath = "https://example.com/ai.jpg",
                             PublishedDate = new DateTime(2026, 6, 11, 0, 0, 0, 0, DateTimeKind.Utc),
                             Title = "The Future of AI: Trends and Predictions"
                         },
@@ -148,7 +148,7 @@ namespace HasanBlog.Migrations
                             Author = "Hasan",
                             CategoryId = 2,
                             Content = "Healthy lifestyle tips...",
-                            FeatureImageUrl = "https://example.com/health.jpg",
+                            FeatureImagePath = "https://example.com/health.jpg",
                             PublishedDate = new DateTime(2026, 6, 11, 0, 0, 0, 0, DateTimeKind.Utc),
                             Title = "10 Tips for a Healthy Lifestyle"
                         },
@@ -158,7 +158,7 @@ namespace HasanBlog.Migrations
                             Author = "Hasan",
                             CategoryId = 3,
                             Content = "Best places to visit...",
-                            FeatureImageUrl = "https://example.com/travel.jpg",
+                            FeatureImagePath = "https://example.com/travel.jpg",
                             PublishedDate = new DateTime(2026, 6, 11, 0, 0, 0, 0, DateTimeKind.Utc),
                             Title = "Top Travel Destinations for 2024"
                         });
@@ -168,7 +168,7 @@ namespace HasanBlog.Migrations
                 {
                     b.HasOne("HasanBlog.Models.Post", "Post")
                         .WithMany("Comments")
-                        .HasForeignKey("PostID")
+                        .HasForeignKey("PostId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 

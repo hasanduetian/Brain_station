@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Intern_BS_23\\HasanBlog\\HasanBlog\\HasanBlog.csproj": {}
+    "D:\\Brain_station\\HasanBlog\\HasanBlog\\HasanBlog.csproj": {}
   },
   "projects": {
-    "D:\\Intern_BS_23\\HasanBlog\\HasanBlog\\HasanBlog.csproj": {
+    "D:\\Brain_station\\HasanBlog\\HasanBlog\\HasanBlog.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Intern_BS_23\\HasanBlog\\HasanBlog\\HasanBlog.csproj",
+        "projectUniqueName": "D:\\Brain_station\\HasanBlog\\HasanBlog\\HasanBlog.csproj",
         "projectName": "HasanBlog",
-        "projectPath": "D:\\Intern_BS_23\\HasanBlog\\HasanBlog\\HasanBlog.csproj",
+        "projectPath": "D:\\Brain_station\\HasanBlog\\HasanBlog\\HasanBlog.csproj",
         "packagesPath": "C:\\Users\\Lenovo\\.nuget\\packages\\",
-        "outputPath": "D:\\Intern_BS_23\\HasanBlog\\HasanBlog\\obj\\",
+        "outputPath": "D:\\Brain_station\\HasanBlog\\HasanBlog\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

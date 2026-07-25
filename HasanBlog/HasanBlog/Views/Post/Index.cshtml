@@ -32,7 +32,7 @@
             <div class="card h-100 border-0 shadow-lg rounded-1">
                 @* <div class="card h-100"> *@
                 <!-- Display Image or Default Image -->
-                <img src="@(!string.IsNullOrEmpty(post.FeatureImageUrl) ? post.FeatureImageUrl : "/images/default-image.jpg")"
+                <img src="@(!string.IsNullOrEmpty(post.FeatureImagePath) ? post.FeatureImagePath : "/images/default-image.jpg")"
                      class="card-img-top"
                      alt="@post.Title"
                      style="height: 300px; object-fit: cover;" />

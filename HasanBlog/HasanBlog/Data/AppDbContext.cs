@@ -30,7 +30,7 @@ namespace HasanBlog.Data
                     Title = "The Future of AI: Trends and Predictions",
                     Content = "Artificial Intelligence is evolving...",
                     Author = "Hasan",
-                    FeatureImageUrl = "https://example.com/ai.jpg",
+                    FeatureImagePath = "https://example.com/ai.jpg",
                     // FIXED: Using a static date instead of DateTime.Now
                     PublishedDate = new DateTime(2026, 6, 11, 0, 0, 0, DateTimeKind.Utc),
                     CategoryId = 1
@@ -41,7 +41,7 @@ namespace HasanBlog.Data
                     Title = "10 Tips for a Healthy Lifestyle",
                     Content = "Healthy lifestyle tips...",
                     Author = "Hasan",
-                    FeatureImageUrl = "https://example.com/health.jpg",
+                    FeatureImagePath = "https://example.com/health.jpg",
                     // FIXED: Using a static date instead of DateTime.Now
                     PublishedDate = new DateTime(2026, 6, 11, 0, 0, 0, DateTimeKind.Utc),
                     CategoryId = 2
@@ -52,7 +52,7 @@ namespace HasanBlog.Data
                     Title = "Top Travel Destinations for 2024",
                     Content = "Best places to visit...",
                     Author = "Hasan",
-                    FeatureImageUrl = "https://example.com/travel.jpg",
+                    FeatureImagePath = "https://example.com/travel.jpg",
                     // FIXED: Using a static date instead of DateTime.Now
                     PublishedDate = new DateTime(2026, 6, 11, 0, 0, 0, DateTimeKind.Utc),
                     CategoryId = 3

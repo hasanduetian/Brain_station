@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HasanBlog")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a72740aaa5d91c3fbb501b785318f06b6e2c2a55")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7c37484d3b678f5abcb83e9a88f300784dfecf8b")]
 [assembly: System.Reflection.AssemblyProductAttribute("HasanBlog")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HasanBlog")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
